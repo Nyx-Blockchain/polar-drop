@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Polar Drop duel</title>
+<style>
+  html,body{height:100%;margin:0}
+  body{background:#0b0e1a;color:#eef1ff;font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center}
+  main{max-width:340px;padding:28px;text-align:center}
+  h1{font-size:26px;margin:0 0 10px}
+  p{margin:0 0 18px;color:#aab1cf}
+  .code{font:600 22px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;color:#ffc94d;margin:0 0 22px}
+  a.btn{display:block;padding:15px 18px;border-radius:14px;text-decoration:none;font-weight:700;margin:0 0 12px}
+  a.open{background:#ffc94d;color:#0b0e1a}
+  a.store{border:1px solid #2a3050;color:#eef1ff}
+  small{color:#7c84a6}
+</style>
+</head>
+<body>
+<main>
+  <h1>Polar Drop duel</h1>
+  <p id="line">Same board, same seed. Can you beat it?</p>
+  <div class="code" id="code" hidden></div>
+  <a class="btn open" id="open" href="polardrop://" hidden>Open in Polar Drop</a>
+  <a class="btn store" href="https://apps.apple.com/app/id6827506253">Get Polar Drop on the App Store</a>
+  <small id="hint" hidden>If nothing opens, install the game, then tap the link again or type the code under Friends.</small>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var c = q.get('c') || '', s = q.get('s') || '';
+  // Same rules as the app: letters, digits and hyphens, at most 12; score is up to 8 digits.
+  if (!/^[A-Za-z0-9-]{1,12}$/.test(c)) return;
+  var url = 'polardrop://duel/' + c;
+  if (/^[0-9]{1,8}$/.test(s)) {
+    url += '?s=' + s;
+    document.getElementById('line').textContent = 'Score to beat: ' + Number(s).toLocaleString('en-GB') + '. Same board, same seed.';
+  }
+  var code = document.getElementById('code'); code.textContent = c.toUpperCase(); code.hidden = false;
+  var open = document.getElementById('open'); open.href = url; open.hidden = false;
+  document.getElementById('hint').hidden = false;
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent)) { location.href = url; }
+})();
+</script>
+</body>
+</html>
