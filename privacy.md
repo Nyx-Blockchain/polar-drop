@@ -3,7 +3,7 @@
 Last updated: 1 December 2026. Operator: Jack Perkins (United Kingdom). Contact: jack@perkins.net.
 
 ## Summary
-Polar Drop works without an account and does not ask for your name, email, contacts or location, and only asks to add to your photo library if you tap Save clip. The app shows optional rewarded ads and collects pseudonymous (tied to a random app-instance ID, not to you) gameplay analytics so we can tune difficulty and keep the game free: in the UK and EEA only if you agree, elsewhere unless you switch it off, and never for children.
+Polar Drop works without an account and does not ask for your name, email, contacts or location, and only asks to add to your photo library if you tap Save clip. The app shows optional rewarded ads and collects pseudonymous (tied to a random app-instance ID, not to you) gameplay analytics so we can tune difficulty and keep the game free: in the UK and EEA only if you agree, elsewhere unless you switch it off (the switch arrives in version 1.3), and never for children.
 
 ## What we collect and why
 **First, your year of birth.** Nothing is collected before you answer. On first launch we ask your year of birth so we can apply the right protections (no personalised ads and no tracking prompt for players under 16 in the UK/EEA or under 13 elsewhere). The year is stored only on your device.
@@ -33,6 +33,9 @@ Polar Drop works without an account and does not ask for your name, email, conta
 - Everywhere else: switch analytics off in the game's Settings ("Share gameplay analytics", version 1.3 and later).
 - Ad tracking: allow or refuse it in your device settings (Settings › Privacy & Security › Tracking). Refusing it does not change analytics.
 - Delete the app to remove all local data (progress, settings, birth year). Analytics data already collected is pseudonymous (tied to a random app-instance ID, not to you) and retained by Firebase for 2 months (the default user-level retention) before aggregation; see [Firebase privacy and security](https://firebase.google.com/support/privacy).
+
+## Your rights
+You can ask what data we hold about you, ask for it to be deleted, or object to its use by writing to jack@perkins.net. Because analytics events carry only a random app-instance ID, please include that ID if you can; without it we usually cannot tell which events are yours, and deleting the app stops any further collection. If you are in the UK you can complain to the Information Commissioner's Office (ico.org.uk); in the EEA, to your local data protection authority. Analytics and advertising data are processed by Google, which may handle them outside the UK and EEA under its own safeguards (see the Google links above).
 
 ## Children
 Polar Drop is suitable for all ages. Players under 16 in the UK/EEA and under 13 elsewhere, based on the birth year you enter, get the same game, shop and reminders as everyone else, but never analytics, personalised ads or the tracking prompt.
